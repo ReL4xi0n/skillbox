@@ -135,6 +135,7 @@ Worth remembering. Nothing here is set up on my PC unless the row says so.
 | [Three.js](https://github.com/mrdoob/three.js) | JavaScript 3D library (its skills are listed above) |
 | [p5.js](https://github.com/processing/p5.js) | Creative coding in JavaScript |
 | [Spline MCP](https://docs.spline.design/generate/spline-mcp-server) | Official MCP server for Spline 3D |
+| [UniRig](https://github.com/VAST-AI-Research/UniRig) | Automatic rigging (skeleton and skin weights) for 3D models |
 | [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Game studio of agents and workflow skills |
 
 ### Design skills
