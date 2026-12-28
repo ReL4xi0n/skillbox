@@ -177,6 +177,7 @@ Worth remembering. Nothing here is set up on my PC unless the row says so.
 | [PyRIT](https://github.com/microsoft/PyRIT) | Microsoft's AI red teaming toolkit |
 | [T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | Multi-agent red teaming platform |
 | [ARTEX](https://github.com/RuoJi6/ARTEX) | AI penetration testing, from an author of the original repo ([community continuation](https://github.com/BaaRai/ARTEX)) |
+| [Claude BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Claude Code skills for bug bounty and external red-team work |
 
 ### Agents and tools
 
