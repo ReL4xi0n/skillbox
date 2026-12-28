@@ -1,0 +1,196 @@
+{
+  "version": 3,
+  "skills": {
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "installedAt": "2026-11-18T06:17:00.126Z",
+      "updatedAt": "2026-11-18T06:17:00.126Z"
+    },
+    "emil-design-eng": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "skillFolderHash": "8086a08e5ebde316c4b9226764f1f2196e1869fa",
+      "installedAt": "2026-12-04T08:08:00.951Z",
+      "updatedAt": "2026-12-04T08:08:00.951Z"
+    },
+    "better-ui": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-ui/SKILL.md",
+      "skillFolderHash": "ae1d93e57d1c83da9232bb00c3a5ea723e687c4c",
+      "installedAt": "2026-12-04T08:08:09.698Z",
+      "updatedAt": "2026-12-04T08:08:09.698Z"
+    },
+    "better-colors": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-colors/SKILL.md",
+      "skillFolderHash": "3c3e731f1102df49cdd1f55d7ed8d34188d5c364",
+      "installedAt": "2026-12-04T08:08:19.271Z",
+      "updatedAt": "2026-12-04T08:08:19.271Z"
+    },
+    "motion-design": {
+      "source": "lottiefiles/motion-design-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/lottiefiles/motion-design-skill.git",
+      "skillPath": "skills/motion-design/SKILL.md",
+      "skillFolderHash": "02fb81a794ade02fc8f0ba098489804fbb5d9858",
+      "installedAt": "2026-12-04T08:08:28.867Z",
+      "updatedAt": "2026-12-04T08:08:28.867Z"
+    },
+    "web-design-guidelines": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "skillFolderHash": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
+      "installedAt": "2026-12-04T08:08:35.661Z",
+      "updatedAt": "2026-12-04T08:08:35.661Z"
+    },
+    "better-motion": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-motion/SKILL.md",
+      "skillFolderHash": "fbcd0de994deb95d50db3b952dcfad7bce875b09",
+      "installedAt": "2026-12-04T08:09:12.263Z",
+      "updatedAt": "2026-12-04T08:09:12.263Z"
+    },
+    "better-layout": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-layout/SKILL.md",
+      "skillFolderHash": "64e4a3435623fc682c9c80e005dba3d1ffd87654",
+      "installedAt": "2026-12-04T08:09:23.545Z",
+      "updatedAt": "2026-12-04T08:09:23.545Z"
+    },
+    "better-typography": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-typography/SKILL.md",
+      "skillFolderHash": "cb24788c1816fa115ec38ac113a1f2f6faa5fa65",
+      "installedAt": "2026-12-04T08:09:33.089Z",
+      "updatedAt": "2026-12-04T08:09:33.089Z"
+    },
+    "better-accessibility": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-accessibility/SKILL.md",
+      "skillFolderHash": "2d28028caed2236244b0bb837abb8f3e148c302b",
+      "installedAt": "2026-12-04T08:09:44.110Z",
+      "updatedAt": "2026-12-04T08:09:44.110Z"
+    },
+    "gestures": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/gestures/SKILL.md",
+      "skillFolderHash": "5ba4049881b07f9781e2156ef311637f4b4b6daf",
+      "installedAt": "2026-12-05T22:35:34.087Z",
+      "updatedAt": "2026-12-05T22:35:34.087Z"
+    },
+    "game-feel": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git",
+      "skillPath": "skills/disciplines/game-feel/SKILL.md",
+      "skillFolderHash": "7fd64d09323a7d805693b603d0301d69dbdbffe4",
+      "pluginName": "disciplines",
+      "installedAt": "2026-12-05T22:35:46.216Z",
+      "updatedAt": "2026-12-05T22:35:46.216Z"
+    },
+    "hairline-adopt": {
+      "source": "lucasmarkes/hairline",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/lucasmarkes/hairline.git",
+      "skillPath": "skills/hairline-adopt/SKILL.md",
+      "skillFolderHash": "57fcc50e29344fd586c5702e0961f72a23573096",
+      "installedAt": "2026-12-07T12:15:33.490Z",
+      "updatedAt": "2026-12-07T12:15:33.490Z"
+    },
+    "hairline-create": {
+      "source": "lucasmarkes/hairline",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/lucasmarkes/hairline.git",
+      "skillPath": "skills/hairline-create/SKILL.md",
+      "skillFolderHash": "9122ab45de4118de7c20fa762753234a3430c83f",
+      "installedAt": "2026-12-07T12:15:33.497Z",
+      "updatedAt": "2026-12-07T12:15:33.497Z"
+    },
+    "motion-primitives": {
+      "source": "godfreya5/motion-primitives-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/godfreya5/motion-primitives-skill.git",
+      "skillPath": ".claude/skills/motion-primitives/SKILL.md",
+      "skillFolderHash": "085193a999aad84918ef6567b43e06478e092dc1",
+      "installedAt": "2026-12-08T07:49:46.612Z",
+      "updatedAt": "2026-12-08T07:49:46.612Z"
+    },
+    "watermelon-ui": {
+      "source": "watermeloncorp/watermelon-platform",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/watermeloncorp/watermelon-platform.git",
+      "skillPath": "skills/watermelon-ui/SKILL.md",
+      "skillFolderHash": "1ea40b13a92c9df7084a7545e9ee10580ca22cf8",
+      "installedAt": "2026-12-08T07:50:01.829Z",
+      "updatedAt": "2026-12-08T07:50:01.829Z"
+    },
+    "bklit-ui": {
+      "source": "bklit/bklit-ui",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/bklit/bklit-ui.git",
+      "skillPath": "skills/bklit-ui/SKILL.md",
+      "skillFolderHash": "bca1da6adf43bc740458d9821c97136a34b7ff51",
+      "installedAt": "2026-12-08T07:50:27.607Z",
+      "updatedAt": "2026-12-08T07:50:27.607Z"
+    },
+    "animejs": {
+      "source": "bowtiedswan/animejs-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/bowtiedswan/animejs-skills.git",
+      "skillPath": "SKILL.md",
+      "skillFolderHash": "cf2bed8d6654a6cfd02d3ff11b74ff3a7a7631e2",
+      "installedAt": "2026-12-08T07:50:35.620Z",
+      "updatedAt": "2026-12-08T07:50:35.620Z"
+    },
+    "kokonutui": {
+      "source": "kokonut-labs/kokonutui",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kokonut-labs/kokonutui.git",
+      "skillPath": "plugins/kokonutui/skills/kokonutui/SKILL.md",
+      "skillFolderHash": "7f109fe5150f8d3717bab6ebc5868647624f6c7f",
+      "installedAt": "2026-12-08T07:51:09.620Z",
+      "updatedAt": "2026-12-08T07:51:09.620Z"
+    },
+    "bklit-ui-design": {
+      "source": "bklit/bklit-ui",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/bklit/bklit-ui.git",
+      "skillPath": "skills/bklit-ui-design/SKILL.md",
+      "skillFolderHash": "fd47023d0f1f1e0d128e4e1afac30f70b238dcfb",
+      "installedAt": "2026-12-08T07:51:25.242Z",
+      "updatedAt": "2026-12-08T07:51:25.242Z"
+    },
+    "apple-liquid-glass": {
+      "source": "xenitV1/liquid-glass-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/xenitV1/liquid-glass-skill.git",
+      "skillPath": "SKILL.md",
+      "skillFolderHash": "8cf508b2e5474c80d4ad6a649186f505b8548307",
+      "installedAt": "2026-12-08T13:07:21.433Z",
+      "updatedAt": "2026-12-08T13:07:21.433Z"
+    }
+  },
+  "dismissed": {}
+}
