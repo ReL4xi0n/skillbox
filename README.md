@@ -6,7 +6,7 @@ Skills marked **npx** install with `npx skills add <owner/repo>`. `skills-lock.j
 
 ## Download everything
 
-`download.ps1` clones every GitHub repo listed here into `%USERPROFILE%\skillbox-repos` and skips what is already there or already installed as a skill, plugin or command. It does not install anything. Eight big repos that are better used through npm, a browser or an installer are left out; edit `$skip` in the script to change that.
+`download.ps1` clones every GitHub repo listed here into `%USERPROFILE%\skillbox-repos` and skips what is already there or already installed as a skill, plugin or command. It does not install anything.
 
 ```powershell
 gh repo clone ReL4xi0n/skillbox "$HOME\skillbox"
@@ -29,7 +29,6 @@ Add `-WhatIf` to preview, or `-To D:\repos` to use another folder.
 | [ReL4xi0n/m3-forge](https://github.com/ReL4xi0n/m3-forge) | Material Design 3 Expressive (mine) | `material3` | repo |
 | [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | Animated icons in one style | `kubai-icons` | git clone |
 | [Hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill | - | - |
-| [Unslop](https://github.com/heydamir/unslop) | Turns AI-looking UI into a designed interface | - | - |
 | [Design DNA](https://github.com/zanwei/design-dna) | Turns reference UIs into design tokens as JSON | - | - |
 | [Genjutsu](https://github.com/AThevon/genjutsu) | Design skills for motion and visual identity | - | - |
 
