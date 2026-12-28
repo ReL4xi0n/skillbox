@@ -4,6 +4,17 @@ Repos, tools and agent skills worth keeping: what each is for and where to get i
 
 Skills marked **npx** install with `npx skills add <owner/repo>`. `skills-lock.json` is a copy of that tool's record from my PC (2026-12-28). For the rest, follow the linked repo.
 
+## Download everything
+
+`download.ps1` clones every GitHub repo listed here into `%USERPROFILE%\skillbox-repos` and skips what is already there or already installed as a skill, plugin or command. It does not install anything.
+
+```powershell
+gh repo clone ReL4xi0n/skillbox "$HOME\skillbox"
+powershell -ExecutionPolicy Bypass -File "$HOME\skillbox\download.ps1"
+```
+
+Add `-WhatIf` to preview, or `-To D:\repos` to use another folder.
+
 ## Design and UI
 
 | Name | What it's for | Skills | Via |
