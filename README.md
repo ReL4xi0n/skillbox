@@ -28,7 +28,7 @@ Add `-WhatIf` to preview, or `-To D:\repos` to use another folder.
 | [xenitV1/liquid-glass-skill](https://github.com/xenitV1/liquid-glass-skill) | Apple Liquid Glass on any platform | `apple-liquid-glass` | npx |
 | [ReL4xi0n/m3-forge](https://github.com/ReL4xi0n/m3-forge) | Material Design 3 Expressive (mine) | `material3` | repo |
 | [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | Animated icons in one style | `kubai-icons` | git clone |
-| [Hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill | - | - |
+| [Hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill | `hallmark` | npx |
 | [Design DNA](https://github.com/zanwei/design-dna) | Turns reference UIs into design tokens as JSON | - | - |
 | [Genjutsu](https://github.com/AThevon/genjutsu) | Design skills for motion and visual identity | - | - |
 
@@ -98,7 +98,7 @@ Add `-WhatIf` to preview, or `-To D:\repos` to use another folder.
 | [Motion](https://github.com/motiondivision/motion) | Animation library for React and JavaScript | - | - |
 | [Anime.js](https://github.com/juliangarnier/anime) | JavaScript animation engine | - | - |
 | [Lenis](https://github.com/darkroomengineering/lenis) | Smooth scroll | - | - |
-| [Transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI transitions, with skills for agents | - | - |
+| [Transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI transitions, with skills for agents | `transitions-dev` | repo |
 | [Amicro](https://github.com/Subhan-code/Amicro--Micro-transitions-) | Micro-transitions for React | - | - |
 | [Bang Motion](https://github.com/bangtutorial/bang-motion) | Agent skill for browser motion graphics | - | - |
 | [Remotion](https://github.com/remotion-dev/remotion) | Videos in React, with [agent skills](https://github.com/remotion-dev/skills) | - | - |
