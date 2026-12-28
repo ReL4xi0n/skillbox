@@ -64,7 +64,7 @@ Skills marked **npx** install with `npx skills add <owner/repo>`. `skills-lock.j
 | [stablyai/orca](https://github.com/stablyai/orca) | Orca CLI and agent orchestration | `orca-cli`, `orca-computer-use`, `orchestration` | Orca |
 | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Current web platform best practices | `modern-web-guidance`, `chrome-extensions` | plugin |
 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | Browser control for agents | `browser-use` | plugin |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | "Laziest senior dev" mode | installed, currently disabled | plugin |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | "Laziest senior dev" mode | `ponytail` | plugin |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | The `npx skills` tool itself | `find-skills` | npx |
 
 ## Writing
