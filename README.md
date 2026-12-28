@@ -6,7 +6,7 @@ Skills marked **npx** install with `npx skills add <owner/repo>`. `skills-lock.j
 
 ## Download everything
 
-`download.ps1` clones every GitHub repo listed here into `%USERPROFILE%\skillbox-repos` and skips what is already there or already installed as a skill, plugin or command. It does not install anything.
+`download.ps1` clones every GitHub repo listed here into `%USERPROFILE%\skillbox-repos` and skips what is already there or already installed as a skill, plugin or command. It does not install anything. Eight big repos that are better used through npm, a browser or an installer are left out; edit `$skip` in the script to change that.
 
 ```powershell
 gh repo clone ReL4xi0n/skillbox "$HOME\skillbox"
