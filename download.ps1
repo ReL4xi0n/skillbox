@@ -6,6 +6,9 @@ param([string]$To = "$HOME\skillbox-repos")
 
 $env:GIT_TERMINAL_PROMPT = '0'   # a deleted repo should fail, not wait for a login
 $skillDirs = "$HOME\.claude\skills", "$HOME\.agents\skills"
+# Big, and used through npm, a browser or an installer rather than from source.
+$skip = 'mrdoob/three.js', 'motiondivision/motion', 'remotion-dev/remotion', 'processing/p5.js',
+    'juliangarnier/anime', 'darkroomengineering/lenis', 'penpot/penpot', 'upscayl/upscayl'
 $got = 0; $had = 0; $failed = @(); $sites = @()
 
 foreach ($row in (Get-Content "$PSScriptRoot\README.md" -Encoding UTF8) -match '^\| \[') {
@@ -18,6 +21,7 @@ foreach ($row in (Get-Content "$PSScriptRoot\README.md" -Encoding UTF8) -match '
 
     foreach ($r in $repos) {
         $owner = $r.Groups[1].Value; $name = $r.Groups[2].Value; $dir = "$To\$owner\$name"
+        if ("$owner/$name" -in $skip) { Write-Host "skip  $owner/$name" -ForegroundColor DarkGray; continue }
         if ($installed -or (Test-Path $dir) -or (Test-Path "$HOME\.claude\plugins\cache\*\$name") -or
             (Get-Command $name -CommandType Application -ErrorAction SilentlyContinue)) {
             Write-Host "have  $owner/$name" -ForegroundColor DarkGray; $had++; continue
