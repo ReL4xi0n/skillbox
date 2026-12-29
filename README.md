@@ -21,16 +21,14 @@ Add `-WhatIf` to preview, or `-To D:\repos` to use another folder.
 |---|---|---|---|
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design vocabulary: critique, audit, polish | `impeccable` | repo |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Art direction and a browser check against generic AI pages | `taste-skill` (`design-taste-frontend`) | repo |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Searchable UI/UX design data | `ui-ux-pro-max`, `design`, `design-system`, `brand`, `banner-design`, `slides`, `ui-styling` | repo |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Searchable UI/UX design data | `ui-ux-pro-max`, `design`, `design-system`, `brand`, `banner-design`, `slides` | repo |
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | Interface polish, one topic per skill | `better-ui`, `better-colors`, `better-layout`, `better-motion`, `better-typography`, `better-accessibility` | npx |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Design engineering and gestures | `emil-design-eng`, `gestures` | npx |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Review against Web Interface Guidelines | `web-design-guidelines` | npx |
 | [xenitV1/liquid-glass-skill](https://github.com/xenitV1/liquid-glass-skill) | Apple Liquid Glass on any platform | `apple-liquid-glass` | npx |
 | [ReL4xi0n/m3-forge](https://github.com/ReL4xi0n/m3-forge) | Material Design 3 Expressive (mine) | `material3` | repo |
 | [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | Animated icons in one style | `kubai-icons` | git clone |
-| [Hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill | `hallmark` | npx |
 | [Design DNA](https://github.com/zanwei/design-dna) | Turns reference UIs into design tokens as JSON | - | - |
-| [Genjutsu](https://github.com/AThevon/genjutsu) | Design skills for motion and visual identity | - | - |
 
 ## Design tools
 
@@ -40,7 +38,6 @@ Add `-WhatIf` to preview, or `-To D:\repos` to use another folder.
 | [OpenPencil](https://github.com/open-pencil/open-pencil) | AI-native editor that opens Figma files | - | - |
 | [Open Design](https://github.com/nexu-io/open-design) | Local-first AI design workspace | - | - |
 | [Paper MCP](https://paper.design/docs/mcp) | MCP server for the Paper design tool | - | - |
-| [Google Stitch](https://github.com/google-labs-code/stitch-skills) | Agent skills for the Stitch MCP server | - | - |
 | [Mobbin MCP](https://github.com/mobbin/mobbin-mcp-server) | Official MCP server for Mobbin's app screens | - | - |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Hand-drawn style whiteboard, with an [MCP app](https://github.com/excalidraw/excalidraw-mcp) | - | - |
 | [Upscayl](https://github.com/upscayl/upscayl) | AI image upscaler for desktop | - | - |
@@ -50,22 +47,17 @@ Add `-WhatIf` to preview, or `-To D:\repos` to use another folder.
 | Name | What it's for | Skills | Via |
 |---|---|---|---|
 | [bklit/bklit-ui](https://github.com/bklit/bklit-ui) | React charts | `bklit-ui`, `bklit-ui-design` | npx |
-| [kokonut-labs/kokonutui](https://github.com/kokonut-labs/kokonutui) | 200+ UI and AI components | `kokonutui` | npx |
-| [WatermelonCorp/watermelon-platform](https://github.com/WatermelonCorp/watermelon-platform) | Watermelon UI components | `watermelon-ui` | npx |
 | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | Isometric line figures that react to the pointer | `hairline-adopt`, `hairline-create` | npx |
 | [Magic UI](https://github.com/magicuidesign/magicui) | Animated components and effects to copy and paste | - | - |
 | [React Bits](https://github.com/DavidHDev/react-bits) | Animated, interactive React components | - | - |
 | [Aceternity UI](https://ui.aceternity.com) | 200+ copy-paste components, blocks and templates | - | - |
 | [Hover.dev](https://www.hover.dev) | Animated React and Tailwind components | - | - |
-| [Motion Primitives](https://github.com/ibelick/motion-primitives) | Animated UI kit | - | - |
 | [21st](https://github.com/serafimcloud/21st) | React components and taste for AI agents, with an [MCP server](https://github.com/21st-dev/magic-mcp) | - | - |
 | [Bencho](https://github.com/cabralorenzo/bencho) | Interactive React blocks and interface sounds | - | - |
 | [Libraries.dev](https://github.com/Jakubantalik/Libraries.dev) | UI effect libraries and on-device models | - | - |
-| [beUI](https://github.com/starc007/ui-components) | Animated components for React, Next.js and React Native | - | - |
 | [Blocks](https://github.com/ephraimduncan/blocks) | 60+ shadcn/ui blocks | - | - |
 | [Badtz UI](https://github.com/badtzx0/badtz-ui) | Animated React components | - | - |
 | [Originkit](https://www.originkit.dev) | Animated components, also for Framer and over MCP | - | - |
-| [23rd](https://github.com/radiumcoders/23rd.dev) | Opinionated shadcn components, shaders and backgrounds | - | - |
 | [shadcncraft](https://github.com/shadcncraft/shadcncraft-free) | Free shadcn/ui components and blocks (paid bundles too) | - | - |
 | [Arc UI (uiarc.dev)](https://github.com/kuratlielia/uiarc) | React components and blocks with motion built in | - | - |
 | [ARC UI (arcui.dev)](https://github.com/arclight-digital/arc-ui) | Lit web components for any framework | - | - |
@@ -84,7 +76,6 @@ Add `-WhatIf` to preview, or `-To D:\repos` to use another folder.
 | [mcpcn](https://github.com/shadcn-labs/mcpcn) | shadcn-style components for MCP and ChatGPT apps | - | - |
 | [OrbUI](https://github.com/designeraashish/orbui) | Orbs, agent faces and other AI interface motion | - | - |
 | [orbkit](https://github.com/zzzzshawn/orbkit) | WebGL shader orbs for React | - | - |
-| [BoardUI](https://github.com/BoardUI/boardui) | Design system for agentic apps and dashboards | - | - |
 
 ## Animation and video
 
@@ -92,11 +83,7 @@ Add `-WhatIf` to preview, or `-To D:\repos` to use another folder.
 |---|---|---|---|
 | [greensock/GSAP](https://github.com/greensock/GSAP) | JavaScript animation library | - | - |
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Official GSAP skills | `gsap-core`, `gsap-frameworks`, `gsap-performance`, `gsap-plugins`, `gsap-react`, `gsap-scrolltrigger`, `gsap-timeline`, `gsap-utils` | repo |
-| [BowTiedSwan/animejs-skills](https://github.com/BowTiedSwan/animejs-skills) | Anime.js v4 | `animejs` | npx |
-| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | Timing, easing, choreography | `motion-design` | npx |
-| [godfreya5/motion-primitives-skill](https://github.com/godfreya5/motion-primitives-skill) | Motion Primitives components | `motion-primitives` | npx |
 | [Motion](https://github.com/motiondivision/motion) | Animation library for React and JavaScript | - | - |
-| [Anime.js](https://github.com/juliangarnier/anime) | JavaScript animation engine | - | - |
 | [Lenis](https://github.com/darkroomengineering/lenis) | Smooth scroll | - | - |
 | [Transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI transitions, with skills for agents | `transitions-dev` | repo |
 | [Amicro](https://github.com/Subhan-code/Amicro--Micro-transitions-) | Micro-transitions for React | - | - |
