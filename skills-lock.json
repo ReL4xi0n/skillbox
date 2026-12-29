@@ -37,15 +37,6 @@
       "installedAt": "2026-12-04T08:08:19.271Z",
       "updatedAt": "2026-12-04T08:08:19.271Z"
     },
-    "motion-design": {
-      "source": "lottiefiles/motion-design-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/lottiefiles/motion-design-skill.git",
-      "skillPath": "skills/motion-design/SKILL.md",
-      "skillFolderHash": "02fb81a794ade02fc8f0ba098489804fbb5d9858",
-      "installedAt": "2026-12-04T08:08:28.867Z",
-      "updatedAt": "2026-12-04T08:08:28.867Z"
-    },
     "web-design-guidelines": {
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
@@ -128,24 +119,6 @@
       "installedAt": "2026-12-07T12:15:33.497Z",
       "updatedAt": "2026-12-07T12:15:33.497Z"
     },
-    "motion-primitives": {
-      "source": "godfreya5/motion-primitives-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/godfreya5/motion-primitives-skill.git",
-      "skillPath": ".claude/skills/motion-primitives/SKILL.md",
-      "skillFolderHash": "085193a999aad84918ef6567b43e06478e092dc1",
-      "installedAt": "2026-12-08T07:49:46.612Z",
-      "updatedAt": "2026-12-08T07:49:46.612Z"
-    },
-    "watermelon-ui": {
-      "source": "watermeloncorp/watermelon-platform",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/watermeloncorp/watermelon-platform.git",
-      "skillPath": "skills/watermelon-ui/SKILL.md",
-      "skillFolderHash": "1ea40b13a92c9df7084a7545e9ee10580ca22cf8",
-      "installedAt": "2026-12-08T07:50:01.829Z",
-      "updatedAt": "2026-12-08T07:50:01.829Z"
-    },
     "bklit-ui": {
       "source": "bklit/bklit-ui",
       "sourceType": "github",
@@ -154,24 +127,6 @@
       "skillFolderHash": "bca1da6adf43bc740458d9821c97136a34b7ff51",
       "installedAt": "2026-12-08T07:50:27.607Z",
       "updatedAt": "2026-12-08T07:50:27.607Z"
-    },
-    "animejs": {
-      "source": "bowtiedswan/animejs-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/bowtiedswan/animejs-skills.git",
-      "skillPath": "SKILL.md",
-      "skillFolderHash": "cf2bed8d6654a6cfd02d3ff11b74ff3a7a7631e2",
-      "installedAt": "2026-12-08T07:50:35.620Z",
-      "updatedAt": "2026-12-08T07:50:35.620Z"
-    },
-    "kokonutui": {
-      "source": "kokonut-labs/kokonutui",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/kokonut-labs/kokonutui.git",
-      "skillPath": "plugins/kokonutui/skills/kokonutui/SKILL.md",
-      "skillFolderHash": "7f109fe5150f8d3717bab6ebc5868647624f6c7f",
-      "installedAt": "2026-12-08T07:51:09.620Z",
-      "updatedAt": "2026-12-08T07:51:09.620Z"
     },
     "bklit-ui-design": {
       "source": "bklit/bklit-ui",
