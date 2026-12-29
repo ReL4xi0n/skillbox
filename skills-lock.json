@@ -136,15 +136,6 @@
       "skillFolderHash": "fd47023d0f1f1e0d128e4e1afac30f70b238dcfb",
       "installedAt": "2026-12-08T07:51:25.242Z",
       "updatedAt": "2026-12-08T07:51:25.242Z"
-    },
-    "apple-liquid-glass": {
-      "source": "xenitV1/liquid-glass-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/xenitV1/liquid-glass-skill.git",
-      "skillPath": "SKILL.md",
-      "skillFolderHash": "8cf508b2e5474c80d4ad6a649186f505b8548307",
-      "installedAt": "2026-12-08T13:07:21.433Z",
-      "updatedAt": "2026-12-08T13:07:21.433Z"
     }
   },
   "dismissed": {}
