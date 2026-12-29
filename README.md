@@ -25,8 +25,6 @@ Add `-WhatIf` to preview, or `-To D:\repos` to use another folder.
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | Interface polish, one topic per skill | `better-ui`, `better-colors`, `better-layout`, `better-motion`, `better-typography`, `better-accessibility` | npx |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Design engineering and gestures | `emil-design-eng`, `gestures` | npx |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Review against Web Interface Guidelines | `web-design-guidelines` | npx |
-| [xenitV1/liquid-glass-skill](https://github.com/xenitV1/liquid-glass-skill) | Apple Liquid Glass on any platform | `apple-liquid-glass` | npx |
-| [ReL4xi0n/m3-forge](https://github.com/ReL4xi0n/m3-forge) | Material Design 3 Expressive (mine) | `material3` | repo |
 | [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | Animated icons in one style | `kubai-icons` | git clone |
 | [Design DNA](https://github.com/zanwei/design-dna) | Turns reference UIs into design tokens as JSON | - | - |
 
